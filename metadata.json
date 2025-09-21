@@ -1,0 +1,5 @@
+{
+  "name": "Simple Mario Game",
+  "description": "A simple platformer game inspired by Super Mario, built with React and Tailwind CSS. Use the arrow keys to move and spacebar to jump. Collect all the coins to win!",
+  "requestFramePermissions": []
+}
